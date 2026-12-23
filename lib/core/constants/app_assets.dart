@@ -1,0 +1,42 @@
+abstract final class AppAssets {
+  static const srbLogo = 'assets/images/srb_logo.png';
+}
+
+abstract final class AppIcons {
+  static const _d = 'assets/icons';
+  static const back = '$_d/back.svg';
+  static const chevron = '$_d/chevron.svg';
+  static const chevronDown = '$_d/chevron_down.svg';
+  static const close = '$_d/close.svg';
+  static const flask = '$_d/flask.svg';
+  static const alert = '$_d/alert.svg';
+  static const info = '$_d/info.svg';
+  static const pencil = '$_d/pencil.svg';
+  static const unlink = '$_d/unlink.svg';
+  static const mobile = '$_d/mobile.svg';
+  static const qr = '$_d/qr.svg';
+  static const check = '$_d/check.svg';
+  static const pin = '$_d/pin.svg';
+  static const calendar = '$_d/calendar.svg';
+  static const calendarPlus = '$_d/calendar_plus.svg';
+  static const clock = '$_d/clock.svg';
+  static const clockPending = '$_d/clock_pending.svg';
+  static const ticket = '$_d/ticket.svg';
+  static const ticketDashed = '$_d/ticket_dashed.svg';
+  static const home = '$_d/home.svg';
+  static const user = '$_d/user.svg';
+  static const swap = '$_d/swap.svg';
+  static const chat = '$_d/chat.svg';
+  static const logout = '$_d/logout.svg';
+  static const bolt = '$_d/bolt.svg';
+  static const lock = '$_d/lock.svg';
+  static const phone = '$_d/phone.svg';
+  static const diamond = '$_d/diamond.svg';
+  static const plus = '$_d/plus.svg';
+  static const minus = '$_d/minus.svg';
+  static const starOutline = '$_d/star_outline.svg';
+  static const starFilled = '$_d/star_filled.svg';
+  static const starSmall = '$_d/star_small.svg';
+  static const wifiOff = '$_d/wifi_off.svg';
+  static const bell = '$_d/bell.svg';
+}
